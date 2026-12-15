@@ -1,8 +1,7 @@
 # 206. Reverse Linked List
 
-- **Playlist Order:** #01
 - **LeetCode:** [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/)
-- **Tutorial Video:** [Reverse a Linked List - LeetCode 206 - Python - Visually Explained](https://www.youtube.com/watch?v=uyTL80yvTrw&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=1)
+- **YouTube:** [Reverse a Linked List - LeetCode 206 - Python - Visually Explained](https://www.youtube.com/watch?v=uyTL80yvTrw&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=1)
 - **Difficulty:** Easy
 
 ## Problem Description
