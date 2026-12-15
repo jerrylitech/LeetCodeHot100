@@ -1,0 +1,39 @@
+# 198. House Robber
+
+- **LeetCode:** [198. House Robber](https://leetcode.com/problems/house-robber/)
+- **YouTube:** [House Robber - LeetCode 198 - Python - Visually Explained](https://www.youtube.com/watch?v=r-ib63mhrNM&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=51)
+- **Difficulty:** Medium
+
+## Problem Description
+
+You are a professional robber planning to rob houses along a street. Each house has a certain amount of money stashed, the only constraint stopping you from robbing each of them is that adjacent houses have security systems connected and **it will automatically contact the police if two adjacent houses were broken into on the same night**.
+
+Given an integer array `nums` representing the amount of money of each house, return *the maximum amount of money you can rob tonight **without alerting the police***.
+
+## Examples
+
+### Example 1
+```text
+Input:  nums = [1, 2, 3, 1]
+Output: 4
+```
+
+### Example 2
+```text
+Input:  nums = [2, 7, 9, 3, 1]
+Output: 12
+```
+
+## Constraints
+
+- `1 <= nums.length <= 100`
+- `0 <= nums[i] <= 400`
+
+## Notes & Approach
+
+> Fill this in after watching the video!
+
+- **Approach:** 
+- **Time Complexity:** $O(\dots)$
+- **Space Complexity:** $O(\dots)$
+- **Key Takeaways:** 
