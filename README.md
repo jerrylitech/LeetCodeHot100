@@ -7,13 +7,16 @@ Daily coding interview preparation following the [LeetCode Hot 100 YouTube Playl
 1. **Watch** the day's tutorial video from the playlist table below.
 2. **Read** the problem doc (`problems/<NNN>_lc<ID>_<slug>/README.md`) and jot down key insights.
 3. **Implement** your solution in `solution.py` (replacing the `NotImplementedError` stub).
-4. **Test** your solution locally:
+4. **Test** your solution locally with `pytest`:
    ```bash
-   # Run a single problem's tests
-   python3 -m unittest problems/001_lc206_reverse_linked_list/test_solution.py -v
+   # One-time setup (if pytest is not installed yet)
+   python3 -m pip install pytest
 
-   # Or discover all tests
-   python3 -m unittest discover -s problems -p "test_*.py" -v
+   # Run a single problem's tests
+   pytest problems/001_lc206_reverse_linked_list/test_solution.py -v
+
+   # Or run all tests
+   pytest -v
    ```
 5. **Commit & Push** your progress to GitHub and check off `[x]` in the table below.
 
@@ -28,7 +31,7 @@ Daily coding interview preparation following the [LeetCode Hot 100 YouTube Playl
     └── 001_lc206_reverse_linked_list/
         ├── README.md          # Problem statement, examples, constraints & notes
         ├── solution.py        # Wait-to-fill solution stub
-        └── test_solution.py   # Unit tests (unittest / pytest compatible)
+        └── test_solution.py   # Pytest test cases
 ```
 
 ## Playlist Order (73 Videos)
