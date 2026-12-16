@@ -41,9 +41,13 @@ Output: 3
 
 ## Notes & Approach
 
-> Fill this in after watching the video!
-
-- **Approach:** 
-- **Time Complexity:** $O(\dots)$
-- **Space Complexity:** $O(\dots)$
+- **Approach:** Floyd's Tortoise and Hare (Cycle Detection).
+  - Treat the array as a linked list where `index -> nums[index]`.
+  - Since values are in range `[1, n]` and length is `n + 1`, a cycle must exist and index 0 cannot be part of the cycle (no value points to 0).
+  - **Phase 1:** Find intersection using fast & slow pointers (`slow = nums[slow]`, `fast = nums[nums[fast]]`).
+  - **Phase 2:** Reset `slow = 0`, keep `fast` at intersection, and advance both 1 step at a time until they meet at the cycle entrance (the duplicate value).
+- **Time Complexity:** $O(n)$
+- **Space Complexity:** $O(1)$
 - **Key Takeaways:** 
+  - Using `while True` with `break` avoids the edge case where `slow == fast == 0` at the very start.
+  - No modification to the input array required. 

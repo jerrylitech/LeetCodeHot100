@@ -76,7 +76,7 @@ Daily coding interview preparation following the [LeetCode Hot 100 YouTube Playl
 | 38 | 34 | [34. Find First and Last Position of Element in Sorted Array](problems/038_lc34_first_and_last_position_of_element_in_sorted_array/) | [Video](https://www.youtube.com/watch?v=J7ySy5UGs1w&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=38) | [ ] |
 | 39 | 33 | [33. Search in Rotated Sorted Array](problems/039_lc33_search_in_rotated_sorted_array/) | [Video](https://www.youtube.com/watch?v=CXh6_213tFs&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=39) | [ ] |
 | 40 | 74 | [74. Search a 2D Matrix](problems/040_lc74_search_a_2d_matrix/) | [Video](https://www.youtube.com/watch?v=Gw83rXNEgio&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=40) | [ ] |
-| 41 | 287 | [287. Find the Duplicate Number](problems/041_lc287_find_the_duplicate_number/) | [Video](https://www.youtube.com/watch?v=THalFVJ_3Io&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=41) | [ ] |
+| 41 | 287 | [287. Find the Duplicate Number](problems/041_lc287_find_the_duplicate_number/) | [Video](https://www.youtube.com/watch?v=THalFVJ_3Io&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=41) | [x] |
 | 42 | 56 | [56. Merge Intervals](problems/042_lc56_merge_intervals/) | [Video](https://www.youtube.com/watch?v=yrGJLhg5fNo&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=42) | [ ] |
 | 43 | 215 | [215. Kth Largest Element in an Array](problems/043_lc215_kth_largest_element_in_an_array/) | [Video](https://www.youtube.com/watch?v=WIdhYsfskX0&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=43) | [ ] |
 | 44 | 406 | [406. Queue Reconstruction by Height](problems/044_lc406_queue_reconstruction_by_height/) | [Video](https://www.youtube.com/watch?v=Xt8XCFpS00U&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=44) | [ ] |
