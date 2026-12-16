@@ -7,13 +7,12 @@ Daily coding interview preparation following the [LeetCode Hot 100 YouTube Playl
 1. **Watch** the day's tutorial video from the playlist table below.
 2. **Read** the problem doc (`problems/<NNN>_lc<ID>_<slug>/README.md`) and jot down key insights.
 3. **Implement** your solution in `solution.py` (replacing the `NotImplementedError` stub).
-4. **Test** your solution locally with `pytest`:
+4. **Test** your solution with the built-in runner (no venv activation needed):
    ```bash
-   # Run a single problem's tests
-   .venv/bin/pytest problems/001_lc206_reverse_linked_list/test_solution.py -v
-
-   # Or run all tests
-   .venv/bin/pytest -v
+   ./test 41         # Test problem 041
+   ./test 1          # Test problem 001
+   ./test 287        # Test by LeetCode # (LC 287)
+   ./test            # Test all problems
    ```
 5. **Commit & Push** your progress to GitHub and check off `[x]` in the table below.
 

@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""
+Quick test runner for LeetCodeHot100.
+Usage:
+    ./test 41         # Run problem 041
+    ./test 1          # Run problem 001
+    ./test lc287      # Run problem by LC number
+    ./test            # Run all tests
+"""
+
+import sys
+import os
+import subprocess
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parent
+VENV_PYTEST = ROOT_DIR / ".venv" / "bin" / "pytest"
+PYTEST_CMD = str(VENV_PYTEST) if VENV_PYTEST.exists() else "pytest"
+
+def main():
+    args = sys.argv[1:]
+    
+    if not args:
+        # Run all tests
+        cmd = [PYTEST_CMD]
+    else:
+        target = args[0]
+        extra_args = args[1:]
+        
+        # If user passed a number like "41" or "1", format it to 3-digit prefix "041" / "001"
+        if target.isdigit():
+            padded = f"{int(target):03d}"
+            # Find matching folder in problems/
+            matches = list((ROOT_DIR / "problems").glob(f"{padded}_*"))
+            if not matches:
+                # Also try matching LC number like lc287
+                matches = list((ROOT_DIR / "problems").glob(f"*_lc{target}_*"))
+            
+            if matches:
+                cmd = [PYTEST_CMD, str(matches[0])] + extra_args
+            else:
+                cmd = [PYTEST_CMD, "-k", target] + extra_args
+        else:
+            # String keyword like lc287, reverse, etc.
+            matches = list((ROOT_DIR / "problems").glob(f"*{target}*"))
+            if matches:
+                cmd = [PYTEST_CMD, str(matches[0])] + extra_args
+            else:
+                cmd = [PYTEST_CMD, "-k", target] + extra_args
+
+    print(f"🚀 Running: {' '.join(cmd)}")
+    result = subprocess.run(cmd, cwd=str(ROOT_DIR))
+    sys.exit(result.returncode)
+
+if __name__ == "__main__":
+    main()
