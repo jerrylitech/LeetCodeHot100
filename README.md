@@ -14,7 +14,12 @@ Daily coding interview preparation following the [LeetCode Hot 100 YouTube Playl
    ./test 287        # Test by LeetCode # (LC 287)
    ./test            # Test all problems
    ```
-5. **Commit & Push** your progress to GitHub and check off `[x]` in the table below.
+5. **Commit & Push** your progress to GitHub and check off `[x]` in the table below:
+   ```bash
+   git add .
+   git commit -m "solve: #041 LC 287 Find the Duplicate Number"
+   git push
+   ```
 
 ## Repository Structure
 
