@@ -33,6 +33,6 @@ Output: [[1, 5]]
 > Fill this in after watching the video!
 
 - **Approach:** 
-- **Time Complexity:** $O(\dots)$
-- **Space Complexity:** $O(\dots)$
+- **Time Complexity:** $O(nlogn)$
+- **Space Complexity:** $O(n)$
 - **Key Takeaways:** 
