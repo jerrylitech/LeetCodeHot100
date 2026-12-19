@@ -8,8 +8,8 @@ class Solution:
         intervals.sort(key=lambda x:x[0])
         res=[intervals[0]]
         for cur in intervals[1:]:
-            if cur [0] <= res[-1][1] and cur[1] > res[-1][1]:
-                res[-1][1]=cur[1]
+            if cur [0] <= res[-1][1]:
+                res[-1][1]=max(res[-1][1], cur[1])
             else:
                 res.append(cur)
         return res
