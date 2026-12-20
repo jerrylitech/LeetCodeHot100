@@ -84,7 +84,7 @@ Daily coding interview preparation following the [LeetCode Hot 100 YouTube Playl
 | 41 | 287 | [287. Find the Duplicate Number](problems/041_lc287_find_the_duplicate_number/) | [Video](https://www.youtube.com/watch?v=THalFVJ_3Io&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=41) | [x] |
 | 42 | 56 | [56. Merge Intervals](problems/042_lc56_merge_intervals/) | [Video](https://www.youtube.com/watch?v=yrGJLhg5fNo&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=42) | [x] |
 | 43 | 215 | [215. Kth Largest Element in an Array](problems/043_lc215_kth_largest_element_in_an_array/) | [Video](https://www.youtube.com/watch?v=WIdhYsfskX0&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=43) | [x] |
-| 44 | 406 | [406. Queue Reconstruction by Height](problems/044_lc406_queue_reconstruction_by_height/) | [Video](https://www.youtube.com/watch?v=Xt8XCFpS00U&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=44) | [ ] |
+| 44 | 406 | [406. Queue Reconstruction by Height](problems/044_lc406_queue_reconstruction_by_height/) | [Video](https://www.youtube.com/watch?v=Xt8XCFpS00U&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=44) | [x] |
 | 45 | 4 | [4. Median of Two Sorted Arrays](problems/045_lc4_median_of_two_sorted_arrays/) | [Video](https://www.youtube.com/watch?v=eUvfNcHhi5o&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=45) | [ ] |
 | 46 | 23 | [23. Merge k Sorted Lists](problems/046_lc23_merge_k_sorted_lists/) | [Video](https://www.youtube.com/watch?v=zEP5B4CM6ac&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=46) | [ ] |
 | 47 | 146 | [146. LRU Cache](problems/047_lc146_lru_cache/) | [Video](https://www.youtube.com/watch?v=Eb9IUMuiwYc&list=PLZ1XikRjVdB7s17J1qLwi1e-CZcs9OLO4&index=47) | [ ] |
