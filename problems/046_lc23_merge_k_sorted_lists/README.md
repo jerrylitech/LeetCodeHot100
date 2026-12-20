@@ -43,6 +43,6 @@ Output: []
 > Fill this in after watching the video!
 
 - **Approach:** 
-- **Time Complexity:** $O(\dots)$
+- **Time Complexity:** $O(n*logk)$
 - **Space Complexity:** $O(\dots)$
 - **Key Takeaways:** 

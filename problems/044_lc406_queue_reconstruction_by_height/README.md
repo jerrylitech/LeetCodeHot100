@@ -35,6 +35,6 @@ Output: [[4, 0], [5, 0], [2, 2], [3, 2], [1, 4], [6, 0]]
 > Fill this in after watching the video!
 
 - **Approach:** 
-- **Time Complexity:** $O(\dots)$
-- **Space Complexity:** $O(\dots)$
+- **Time Complexity:** $O(n^2)$
+- **Space Complexity:** $O(n)$
 - **Key Takeaways:** 
