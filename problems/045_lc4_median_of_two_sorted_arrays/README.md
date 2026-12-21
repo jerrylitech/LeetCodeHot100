@@ -37,6 +37,6 @@ Output: 2.5
 > Fill this in after watching the video!
 
 - **Approach:** 
-- **Time Complexity:** $O(\dots)$
+- **Time Complexity:** $O(log(min(m+n)))$
 - **Space Complexity:** $O(\dots)$
 - **Key Takeaways:** 
