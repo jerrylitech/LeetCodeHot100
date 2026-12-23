@@ -42,7 +42,7 @@ Output: false
 
 > Fill this in after watching the video!
 
-- **Approach:** 
-- **Time Complexity:** $O(\dots)$
-- **Space Complexity:** $O(\dots)$
+- **Approach:** stack
+- **Time Complexity:** $O(n)$
+- **Space Complexity:** $O(n)$
 - **Key Takeaways:** 

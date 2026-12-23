@@ -37,7 +37,7 @@ Output: false
 
 > Fill this in after watching the video!
 
-- **Approach:** 
-- **Time Complexity:** $O(\dots)$
+- **Approach:** Trabslate it into 1D array
+- **Time Complexity:** $O(log(m*n))$
 - **Space Complexity:** $O(\dots)$
 - **Key Takeaways:** 

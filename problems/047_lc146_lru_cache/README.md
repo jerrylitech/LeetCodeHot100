@@ -36,6 +36,6 @@ Output: [null, null, null, 1, null, -1, null, -1, 3, 4]
 > Fill this in after watching the video!
 
 - **Approach:** 
-- **Time Complexity:** $O(\dots)$
-- **Space Complexity:** $O(\dots)$
+- **Time Complexity:** $O(1)$
+- **Space Complexity:** $O(cap)$
 - **Key Takeaways:** 

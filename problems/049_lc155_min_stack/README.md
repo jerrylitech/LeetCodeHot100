@@ -36,7 +36,7 @@ Output: [null,null,null,null,-3,null,0,-2]
 
 > Fill this in after watching the video!
 
-- **Approach:** 
-- **Time Complexity:** $O(\dots)$
-- **Space Complexity:** $O(\dots)$
+- **Approach:** auxiliary synchronized stack
+- **Time Complexity:** $O(1)$
+- **Space Complexity:** $O(n)$
 - **Key Takeaways:** 
