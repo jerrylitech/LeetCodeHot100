@@ -32,7 +32,7 @@ Output: 3
 
 > Fill this in after watching the video!
 
-- **Approach:** 
+- **Approach:** dp bottom-up or top-down
 - **Time Complexity:** $O(\dots)$
 - **Space Complexity:** $O(\dots)$
 - **Key Takeaways:** 
