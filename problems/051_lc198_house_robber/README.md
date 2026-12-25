@@ -33,7 +33,7 @@ Output: 12
 
 > Fill this in after watching the video!
 
-- **Approach:** 
-- **Time Complexity:** $O(\dots)$
-- **Space Complexity:** $O(\dots)$
+- **Approach:** DP
+- **Time Complexity:** $O(n)$
+- **Space Complexity:** Bottom up: $O(1)$; Top down: $O(n)$
 - **Key Takeaways:** 
