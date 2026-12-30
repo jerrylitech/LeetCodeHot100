@@ -37,7 +37,7 @@ Output: 23
 
 > Fill this in after watching the video!
 
-- **Approach:** 
-- **Time Complexity:** $O(\dots)$
-- **Space Complexity:** $O(\dots)$
+- **Approach:** Kadane
+- **Time Complexity:** $O(n)$
+- **Space Complexity:** $O(1)$
 - **Key Takeaways:** 
