@@ -42,7 +42,7 @@ Output: 0
 
 > Fill this in after watching the video!
 
-- **Approach:** 
-- **Time Complexity:** $O(\dots)$
-- **Space Complexity:** $O(\dots)$
+- **Approach:** DP
+- **Time Complexity:** $O(amount*n)$
+- **Space Complexity:** $O(amount)$
 - **Key Takeaways:** 
