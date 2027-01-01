@@ -40,7 +40,7 @@ Output: "abcabccdcdcdef"
 
 > Fill this in after watching the video!
 
-- **Approach:** 
-- **Time Complexity:** $O(\dots)$
-- **Space Complexity:** $O(\dots)$
+- **Approach:** Symbol Stack
+- **Time Complexity:** $O(OutputLen)$
+- **Space Complexity:** $O(OutputLen)$
 - **Key Takeaways:** 
