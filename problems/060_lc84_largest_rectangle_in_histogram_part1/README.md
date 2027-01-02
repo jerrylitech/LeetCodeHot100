@@ -31,7 +31,7 @@ Output: 4
 
 > Fill this in after watching the video!
 
-- **Approach:** 
+- **Approach:** Waitong Stack / Mono Stack / Increasing
 - **Time Complexity:** $O(\dots)$
 - **Space Complexity:** $O(\dots)$
 - **Key Takeaways:** 

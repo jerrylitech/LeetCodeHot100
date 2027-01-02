@@ -37,7 +37,7 @@ Output: [1, 1, 0]
 
 > Fill this in after watching the video!
 
-- **Approach:** Waiting Stack (Mono Stack) 
+- **Approach:** Waiting Stack / Mono Stack / Decreasing Stack
 - **Time Complexity:** $O(n)$
 - **Space Complexity:** $O(n)$
 - **Key Takeaways:** 
